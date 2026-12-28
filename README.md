@@ -1,2 +1,46 @@
-# manufacturing-dx-learning-log
-Manufacturing DX, Python, Power Platform and AWS learning log
+\# 製造業DX 学習ログ
+
+
+
+日本の生産技術職が、製造現場で使えるDXスキルを身につけるための公開学習ログです。
+
+
+
+\## 学習テーマ
+
+
+
+\- Pythonによる定型作業の自動化
+
+\- SQLとデータ分析
+
+\- Microsoft Power Platform
+
+\- AWSを使ったデータ分析
+
+\- GitとGitHub
+
+
+
+\## 2027年の目標
+
+
+
+\- Pythonの自動化ツールを3本作る
+
+\- Power Platformの実用例を作る
+
+\- 製造現場を想定したAWSデータ分析の事例を1本作る
+
+\- 作ったもの、学んだこと、次に改善したいことを記録する
+
+
+
+\## 注意
+
+
+
+\- 会社の情報や業務上の機密データは含みません。
+
+\- このリポジトリで使うサンプルデータは、架空のもの、または公開されているものです。
+
